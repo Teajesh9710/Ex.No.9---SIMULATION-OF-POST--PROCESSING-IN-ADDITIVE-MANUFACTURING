@@ -1,7 +1,5 @@
 # Ex.No.  - SIMULATION OF POST PROCESSING IN ADDITIVE MANUFACTURING
 
-### DATE: 
-
 ## AIM: 
 ### To simulate the post processing of 3d printed parts via support Removal, UV Curing & Heat Treatment.
 
@@ -47,8 +45,17 @@
 
 ## Output:
 
-### Name:
-### Register Number:
+<img width="1920" height="1080" alt="Screenshot (302)" src="https://github.com/user-attachments/assets/b4153877-bac6-46d1-8159-d002ed727cb4" />
+
+
+<img width="1920" height="1080" alt="Screenshot (303)" src="https://github.com/user-attachments/assets/0fc53271-78e1-48a4-85b1-07c9187c230e" />
+
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/9c563b01-5d8b-4482-aa45-5e9f5c6c4dad" />
+
+
+### Name: TEAJESH R
+### Register Number: 212225240167
 
 ## Result: 
 ### Thus the simulation on the Postprocessing in additive manufacturing is completed.
